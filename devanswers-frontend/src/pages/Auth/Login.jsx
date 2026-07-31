@@ -10,7 +10,7 @@ const Login = () => {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
 
-  //Your Code Here
+  const dispatch = useDispatch();
 
   const navigate = useNavigate();
   const {
@@ -21,7 +21,7 @@ const Login = () => {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
-    //Your Code Here
+    dispatch(loginUser({ email, password }));
   };
 
   useEffect(() => {

@@ -14,7 +14,7 @@ const Header = () => {
   const isAuthenticated = !!userInfo;
   const { isDarkMode } = useSelector((state) => state.theme);
   const [showMobileMenu, setShowMobileMenu] = useState(false);
-  //Your Code Here
+  const dispatch = useDispatch();
   
   const handleCloseMobileMenu = () => setShowMobileMenu(false);
   const handleShowMobileMenu = () => setShowMobileMenu(true);
@@ -28,7 +28,7 @@ const Header = () => {
   }
 
   const handleLogout = () => {
-      //Your Code Here
+    dispatch(logoutUser());
     navigate('/');
   }
 

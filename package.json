@@ -1,0 +1,7 @@
+{
+  "name": "week8-graded-project-solution",
+  "private": true,
+  "scripts": {
+    "test": "npm test --prefix devanswers-frontend"
+  }
+}
